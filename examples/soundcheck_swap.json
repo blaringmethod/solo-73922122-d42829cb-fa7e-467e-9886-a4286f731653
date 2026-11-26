@@ -1,0 +1,7 @@
+{
+  "connections": [
+    {"booth": "A", "source": "ja", "wire_id": "W-01"},
+    {"booth": "B", "source": "de", "wire_id": "W-02"},
+    {"booth": "C", "source": "ja", "wire_id": "W-09"}
+  ]
+}
